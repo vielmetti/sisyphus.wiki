@@ -2,7 +2,7 @@ Welcome to the sisyphus wiki!
 
 - [[Sisyphus]], the project
 - [[yesterbox]], one technique
-- [[nmh]], GNU MH mail handler
+- [[nmh]], new version of classic Rand MH mail handler
 
 Looking for some tools:
 
