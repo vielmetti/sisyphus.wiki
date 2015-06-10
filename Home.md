@@ -3,6 +3,7 @@ Welcome to the sisyphus wiki!
 - [[Sisyphus]], the project
 - [[yesterbox]], one technique
 - [[nmh]], new version of classic Rand MH mail handler
+- [[fetchmail]], download your inbox
 
 Looking for some tools:
 
