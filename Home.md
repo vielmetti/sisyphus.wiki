@@ -4,6 +4,7 @@ Welcome to the sisyphus wiki!
 - [[yesterbox]], one technique
 - [[nmh]], new version of classic Rand MH mail handler
 - [[fetchmail]], download your inbox
+- [[alpine]], a full screen mail reader for your shell based on Pine from U Washington
 
 Looking for some tools:
 
