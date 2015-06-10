@@ -1,0 +1,1 @@
+In Greek mythology, Sisyphus was condemned to empty his email inbox each day, only to find it full the next day.
